@@ -1,0 +1,20 @@
+:root{--bg:#fffdf7;--ink:#241c15;--sub:#6b5d50;--line:#eadfce;--sun:#ffd84d;--coral:#d8431f;--leaf:#0f7a4d;--card:#fff}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{background:var(--sun)}header .wrap{padding-top:44px;padding-bottom:40px}
+header h1{font-size:clamp(32px,6vw,52px);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px;font-weight:900}
+header p{margin:0;font-size:17px;max-width:620px}
+header.s .wrap{padding-top:16px;padding-bottom:16px}header.s a{font-weight:800;text-decoration:none}
+main{padding:34px 0 60px}h2{font-size:22px;letter-spacing:-.02em;margin:0 0 16px}
+.item{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:24px 0;border-top:1px solid var(--line)}
+.item img,.book img{width:100%;display:block;border:1px solid var(--line);border-radius:6px;background:#fff}
+.item h3{margin:2px 0 4px;font-size:21px;line-height:1.38;letter-spacing:-.02em}.item h3 a{text-decoration:none}.item h3 a:hover{text-decoration:underline}
+.read{color:var(--coral);font-weight:700;font-size:14px}.who{color:var(--sub);font-size:14.5px;margin:0 0 8px}.item p.s{margin:0 0 14px}
+.btn{display:inline-block;padding:9px 16px;border-radius:9px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid var(--ink);margin:0 6px 6px 0}
+.btn.m{background:var(--ink);color:#fff}.lic{color:var(--leaf);font-weight:700;font-size:14px;white-space:nowrap}
+.book{display:grid;grid-template-columns:280px 1fr;gap:36px;align-items:start}.book h1{font-size:clamp(26px,4.4vw,38px);line-height:1.28;letter-spacing:-.03em;margin:4px 0 10px}
+.book .s{font-size:18px}.terms{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;color:var(--sub)}.terms h2{font-size:17px;color:var(--ink);margin:0 0 8px}.terms p{margin:0 0 10px}
+footer{border-top:1px solid var(--line);padding:24px 0 50px;color:var(--sub);font-size:14.5px}footer p{margin:0 0 8px}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+@media(max-width:640px){.item{grid-template-columns:92px 1fr;gap:16px}.item h3{font-size:18.5px}.book{grid-template-columns:1fr;gap:22px}.book img{max-width:230px}}
