@@ -1,18 +1,20 @@
-# 그레이트송 읽기 서재
+# Greatsong Books
 
-AI와 교육에 관한 좋은 보고서와 논문을 한국어로 옮겨 모아 둔 읽기 서재입니다. 나누어도 되는 자료만 올립니다.
+그레이트송 읽기 서재. AI와 교육에 관한 좋은 보고서와 논문을 한국어와 영어로 읽는 서재입니다.
 
-**읽으러 가기: https://greatsong.github.io/greatsong-reading/**
+**읽으러 가기: https://greatsong.github.io/greatsong-books/**
 
-| 제목 | 글쓴이 | 종류 | 이용 조건 |
+![Greatsong Books](og/home.png)
+
+| 제목 | 글쓴이 | 읽는 법 | 이용 조건 |
 |---|---|---|---|
-| [MIT 교육 보고서와 생성형 AI 후속 연구](https://greatsong.github.io/greatsong-reading/ai-education-research-2026/) | Codex 정리 | 조사 요약 | 직접 정리한 글 |
-| [AI 시대의 학생 평가: 고등교육의 평가 방식과 정책 재설계를 위한 고려사항](https://greatsong.github.io/greatsong-reading/oecd-assessing-students-ai/) | OECD | 전문 번역 | CC BY 4.0 |
-| [사람 중심 생성형 AI 피드백 설계: 과학 논증 여러 기관 실험](https://greatsong.github.io/greatsong-reading/ates-genai-feedback-design/) | Ates, H. | 전문 번역 | CC BY 4.0 |
-| [생성형 AI 시대의 고등교육 평가: 체계적 문헌고찰](https://greatsong.github.io/greatsong-reading/crompton-burke-genai-assessment-review/) | Crompton, H., Burke, D. | 전문 번역 | CC BY 4.0 |
-| [칠판에서 챗봇으로, 교사는 무엇을 했을까: 나이지리아 방과 후 AI 영어 수업](https://greatsong.github.io/greatsong-reading/world-bank-chalkboards-to-chatbots/) | 세계은행 De Simone 외 | 요약 번역과 해설 | CC BY 3.0 IGO |
-| [오늘 고친 오류를 7주 뒤에도 찾을까: AI 디버깅 연구](https://greatsong.github.io/greatsong-reading/albadarin-ai-debugging-retention/) | Albadarin 외 | 번역과 해설 | CC BY 4.0 |
-| [AI 조언 검토와 독립 판단: 중국 직업교육 TRACE 연구](https://greatsong.github.io/greatsong-reading/xiong-trace-ai-advice/) | Xiong, Wu, Nie, Li | 요약 번역과 해설 | CC BY 4.0 |
+| [MIT 교육 보고서와 생성형 AI 후속 연구](https://greatsong.github.io/greatsong-books/ai-education-research-2026/) | Codex 정리 | 한국어 PDF | 직접 정리한 글 |
+| [AI 시대의 학생 평가: 고등교육의 평가 방식과 정책 재설계를 위한 고려사항](https://greatsong.github.io/greatsong-books/oecd-assessing-students-ai/) | OECD | 한국어 + English | CC BY 4.0 |
+| [사람 중심 생성형 AI 피드백 설계: 과학 논증 여러 기관 실험](https://greatsong.github.io/greatsong-books/ates-genai-feedback-design/) | Ates, H. | 한국어 + English | CC BY 4.0 |
+| [생성형 AI 시대의 고등교육 평가: 체계적 문헌고찰](https://greatsong.github.io/greatsong-books/crompton-burke-genai-assessment-review/) | Crompton, H., Burke, D. | 한국어 + English | CC BY 4.0 |
+| [칠판에서 챗봇으로, 교사는 무엇을 했을까: 나이지리아 방과 후 AI 영어 수업](https://greatsong.github.io/greatsong-books/world-bank-chalkboards-to-chatbots/) | 세계은행 De Simone 외 | 한국어, 웹과 PDF | CC BY 3.0 IGO |
+| [오늘 고친 오류를 7주 뒤에도 찾을까: AI 디버깅 연구](https://greatsong.github.io/greatsong-books/albadarin-ai-debugging-retention/) | Albadarin 외 | 한국어, 웹과 PDF | CC BY 4.0 |
+| [AI 조언 검토와 독립 판단: 중국 직업교육 TRACE 연구](https://greatsong.github.io/greatsong-books/xiong-trace-ai-advice/) | Xiong, Wu, Nie, Li | 한국어, 웹과 PDF | CC BY 4.0 |
 
 ## 자료별 출처와 이용 조건
 

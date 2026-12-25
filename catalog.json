@@ -5,8 +5,8 @@
   "people": "Codex 정리",
   "date": "",
   "kind": "조사 요약",
-  "page": "https://greatsong.github.io/greatsong-reading/ai-education-research-2026/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/ai-education-research-2026.pdf",
+  "page": "https://greatsong.github.io/greatsong-books/ai-education-research-2026/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/ai-education-research-2026.pdf",
   "source": "",
   "license": {
    "name": "직접 정리한 글",
@@ -17,12 +17,12 @@
  },
  {
   "title": "AI 시대의 학생 평가: 고등교육의 평가 방식과 정책 재설계를 위한 고려사항",
-  "title_en": "Assessing students in an age of AI",
+  "title_en": "Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education",
   "people": "OECD",
   "date": "2026. 12. 14.",
   "kind": "전문 번역",
-  "page": "https://greatsong.github.io/greatsong-reading/oecd-assessing-students-ai/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/oecd-assessing-students-ai.pdf",
+  "page": "https://greatsong.github.io/greatsong-books/oecd-assessing-students-ai/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/oecd-assessing-students-ai.pdf",
   "source": "https://doi.org/10.1787/880142bc-en",
   "license": {
    "name": "CC BY 4.0",
@@ -33,12 +33,12 @@
  },
  {
   "title": "사람 중심 생성형 AI 피드백 설계: 과학 논증 여러 기관 실험",
-  "title_en": "Human-centered GenAI feedback design in higher education",
+  "title_en": "Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation",
   "people": "Ates, H.",
   "date": "2026. 7. 16.",
   "kind": "전문 번역",
-  "page": "https://greatsong.github.io/greatsong-reading/ates-genai-feedback-design/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/ates-genai-feedback-design.pdf",
+  "page": "https://greatsong.github.io/greatsong-books/ates-genai-feedback-design/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/ates-genai-feedback-design.pdf",
   "source": "https://doi.org/10.1186/s41239-026-00614-9",
   "license": {
    "name": "CC BY 4.0",
@@ -49,12 +49,12 @@
  },
  {
   "title": "생성형 AI 시대의 고등교육 평가: 체계적 문헌고찰",
-  "title_en": "Higher education assessments in the age of GenAI",
+  "title_en": "Higher education assessments in the age of GenAI: a systematic review",
   "people": "Crompton, H., Burke, D.",
   "date": "2026. 10. 16.",
   "kind": "전문 번역",
-  "page": "https://greatsong.github.io/greatsong-reading/crompton-burke-genai-assessment-review/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/crompton-burke-genai-assessment-review.pdf",
+  "page": "https://greatsong.github.io/greatsong-books/crompton-burke-genai-assessment-review/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/crompton-burke-genai-assessment-review.pdf",
   "source": "https://doi.org/10.1186/s41239-026-00627-4",
   "license": {
    "name": "CC BY 4.0",
@@ -65,12 +65,12 @@
  },
  {
   "title": "칠판에서 챗봇으로, 교사는 무엇을 했을까: 나이지리아 방과 후 AI 영어 수업",
-  "title_en": "",
+  "title_en": "From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes in Nigeria",
   "people": "세계은행 De Simone 외",
   "date": "2025. 5.",
   "kind": "요약 번역과 해설",
-  "page": "https://greatsong.github.io/greatsong-reading/world-bank-chalkboards-to-chatbots/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/world-bank-chalkboards-to-chatbots.pdf",
+  "page": "https://greatsong.github.io/greatsong-books/world-bank-chalkboards-to-chatbots/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/world-bank-chalkboards-to-chatbots.pdf",
   "source": "https://documents1.worldbank.org/curated/en/099548105192529324/pdf/IDU-c09f40d8-9ff8-42dc-b315-591157499be7.pdf",
   "license": {
    "name": "CC BY 3.0 IGO",
@@ -81,12 +81,12 @@
  },
  {
   "title": "오늘 고친 오류를 7주 뒤에도 찾을까: AI 디버깅 연구",
-  "title_en": "",
+  "title_en": "Short- and long-term impacts of generative AI-assisted debugging on learning outcomes, retention, and perceptions",
   "people": "Albadarin 외",
   "date": "2026. 12. 15.",
   "kind": "번역과 해설",
-  "page": "https://greatsong.github.io/greatsong-reading/albadarin-ai-debugging-retention/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/albadarin-ai-debugging-retention.pdf",
+  "page": "https://greatsong.github.io/greatsong-books/albadarin-ai-debugging-retention/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/albadarin-ai-debugging-retention.pdf",
   "source": "https://doi.org/10.1007/s40692-026-00410-4",
   "license": {
    "name": "CC BY 4.0",
@@ -97,13 +97,13 @@
  },
  {
   "title": "AI 조언 검토와 독립 판단: 중국 직업교육 TRACE 연구",
-  "title_en": "",
+  "title_en": "Appropriate reliance on AI career advice and unaided transfer: a cluster-randomized trial of the fading TRACE scaffold in Chinese vocational education",
   "people": "Xiong, Wu, Nie, Li",
   "date": "2026. 12. 23.",
   "kind": "요약 번역과 해설",
-  "page": "https://greatsong.github.io/greatsong-reading/xiong-trace-ai-advice/",
-  "pdf": "https://greatsong.github.io/greatsong-reading/pdf/xiong-trace-ai-advice.pdf",
-  "source": "https://doi.org/10.3389/fpsyg.2026.1979417",
+  "page": "https://greatsong.github.io/greatsong-books/xiong-trace-ai-advice/",
+  "pdf": "https://greatsong.github.io/greatsong-books/pdf/xiong-trace-ai-advice.pdf",
+  "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1979417/abstract",
   "license": {
    "name": "CC BY 4.0",
    "url": "https://creativecommons.org/licenses/by/4.0/deed.ko"
