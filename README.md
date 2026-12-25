@@ -1,6 +1,6 @@
 # Greatsong Books
 
-그레이트송 읽기 서재. AI와 교육에 관한 좋은 보고서와 논문을 한국어와 영어로 읽는 서재입니다.
+그레이트송 읽기 서재. AI 시대의 창업과 교육에 관한 좋은 글, 보고서, 논문을 한국어와 영어로 읽는 서재입니다.
 
 **읽으러 가기: https://greatsong.github.io/greatsong-books/**
 
@@ -15,6 +15,9 @@
 | [칠판에서 챗봇으로, 교사는 무엇을 했을까: 나이지리아 방과 후 AI 영어 수업](https://greatsong.github.io/greatsong-books/world-bank-chalkboards-to-chatbots/) | 세계은행 De Simone 외 | 한국어, 웹과 PDF | CC BY 3.0 IGO |
 | [오늘 고친 오류를 7주 뒤에도 찾을까: AI 디버깅 연구](https://greatsong.github.io/greatsong-books/albadarin-ai-debugging-retention/) | Albadarin 외 | 한국어, 웹과 PDF | CC BY 4.0 |
 | [AI 조언 검토와 독립 판단: 중국 직업교육 TRACE 연구](https://greatsong.github.io/greatsong-books/xiong-trace-ai-advice/) | Xiong, Wu, Nie, Li | 한국어, 웹과 PDF | CC BY 4.0 |
+| [어떤 것은 그저 시간이 걸린다](https://greatsong.github.io/greatsong-books/some-things-just-take-time/) | 아르민 로나허(Armin Ronacher) | 한국어 + English | CC BY-NC 4.0 |
+| [밥의 회사](https://greatsong.github.io/greatsong-books/bobs-company/) | 아르민 로나허(Armin Ronacher) | 한국어 + English | CC BY-NC 4.0 |
+| [부트스트랩 창업자로 보낸 여덟 번째 해](https://greatsong.github.io/greatsong-books/bootstrapped-founder-year-8/) | 마이클 린치(Michael Lynch) | 한국어 + English | CC BY 4.0 |
 
 ## 자료별 출처와 이용 조건
 
@@ -71,5 +74,29 @@
 이용 조건: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)
 
 공개된 초록을 한국어로 요약해 옮기고 표, 도식, 해설, 수업 제안을 더했습니다. 저자의 감수를 받지 않았습니다. 최종 편집본이 나오기 전 초록을 기준으로 했습니다.
+
+### 어떤 것은 그저 시간이 걸린다
+
+원문: Armin Ronacher, “Some Things Just Take Time”, Armin Ronacher's Thoughts and Writings, 2026. 3. 20. © Armin Ronacher
+
+이용 조건: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ko)
+
+한국어로 옮기고 각주를 더한 비공식 번역입니다. 글쓴이가 만들거나 검수한 번역이 아닙니다. 영리 목적으로는 쓸 수 없습니다.
+
+### 밥의 회사
+
+원문: Armin Ronacher, “Bob’s Company”, Armin Ronacher's Thoughts and Writings, 2026. 11. 28. © Armin Ronacher
+
+이용 조건: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.ko)
+
+한국어로 옮기고 소제목과 각주를 더한 비공식 번역입니다. 긴 첫 문단은 둘로 나누었습니다. 글쓴이가 만들거나 검수한 번역이 아닙니다. 영리 목적으로는 쓸 수 없습니다.
+
+### 부트스트랩 창업자로 보낸 여덟 번째 해
+
+원문: Michael Lynch, “My Eighth Year as a Bootstrapped Founder”, mtlynch.io, 2026. 2. 3. © Michael Lynch
+
+이용 조건: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ko)
+
+한국어로 옮기고 각주를 더한 비공식 번역입니다. 원문의 그래프 두 개는 값을 읽어 글로 옮겼고, 표의 기호는 낱말로 바꾸었습니다. 글쓴이가 만들거나 검수한 번역이 아닙니다.
 
 번역과 정리는 AI(Claude, Codex)의 도움을 받았습니다. 잘못 옮긴 곳은 이슈로 알려 주세요.
